@@ -1,9 +1,11 @@
 {
-  "group_name": "TODO",
+  "group_name": "LeAnhTuan",
+  "note": "Làm cá nhân: thành viên đang đi thi tại Đà Nẵng, BTC cho phép làm bài một mình.",
   "members": [
-    {"name": "TODO", "student_id": "TODO", "role": "Infra & Sweep Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Data & Probe Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Core Pipeline Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Stress Test & QA Lead"}
+    {
+      "name": "Lê Anh Tuấn",
+      "student_id": "2A202603792",
+      "role": "Infra & Sweep Lead; Data & Probe Lead; Core Pipeline Lead; Stress Test & QA Lead"
+    }
   ]
 }
